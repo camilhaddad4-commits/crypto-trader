@@ -1,14 +1,6 @@
 {
-  "cash": 0.0,
-  "position": {
-    "symbol": "BTC_USD",
-    "margin": 61.06456084510323,
-    "qty": 0.003908272429810206,
-    "entry": 46929.63,
-    "notional_entry": 183.41377907019393,
-    "liq": 31755.716300000004,
-    "opened_ts": 1797991491.8156817
-  },
+  "cash": 72.6116112042247,
+  "position": null,
   "trades": [
     {
       "time": "2026-08-20",
@@ -342,6 +334,15 @@
       "price": 46929.63,
       "qty": 0.003908272429810206,
       "note": "auto:sma-cross-up-4h 3x liq=31,756"
+    },
+    {
+      "time": "2026-12-25",
+      "side": "sell",
+      "symbol": "BTC_USD",
+      "usd": 72.61,
+      "price": 49945.05,
+      "qty": 0.003908272429810206,
+      "note": "auto:take-profit-3x pnl=+11.79 funding=0.160"
     }
   ],
   "day": "2026-08-20",
