@@ -1,14 +1,6 @@
 {
-  "cash": 0.0,
-  "position": {
-    "symbol": "ETH_USD",
-    "margin": 72.52447727077963,
-    "qty": 0.13956167063630337,
-    "entry": 1560.85,
-    "notional_entry": 217.83483361267412,
-    "liq": 1056.1751666666667,
-    "opened_ts": 1798534261.97387
-  },
+  "cash": 69.82499042381009,
+  "position": null,
   "trades": [
     {
       "time": "2026-08-20",
@@ -360,6 +352,15 @@
       "price": 1560.85,
       "qty": 0.13956167063630337,
       "note": "auto:sma-cross-up-4h 3x liq=1,056"
+    },
+    {
+      "time": "2026-12-29",
+      "side": "sell",
+      "symbol": "ETH_USD",
+      "usd": 69.82,
+      "price": 1542.39,
+      "qty": 0.13956167063630337,
+      "note": "auto:sma-cross-down-4h pnl=-2.58 funding=0.037"
     }
   ],
   "day": "2026-08-20",
