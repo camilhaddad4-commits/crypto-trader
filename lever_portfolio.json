@@ -1,6 +1,14 @@
 {
-  "cash": 61.903569131788224,
-  "position": null,
+  "cash": 0.0,
+  "position": {
+    "symbol": "SOL_USD",
+    "margin": 61.82928484883008,
+    "qty": 3.047435303501225,
+    "entry": 60.94,
+    "notional_entry": 185.71070739536466,
+    "liq": 41.23606666666667,
+    "opened_ts": 1798809859.4347286
+  },
   "trades": [
     {
       "time": "2026-08-20",
@@ -379,6 +387,15 @@
       "price": 1577.97,
       "qty": 0.12785961916562716,
       "note": "auto:stop-loss-3x pnl=-7.72 funding=0.041"
+    },
+    {
+      "time": "2027-01-01",
+      "side": "buy",
+      "symbol": "SOL_USD",
+      "usd": 61.9,
+      "price": 60.94,
+      "qty": 3.047435303501225,
+      "note": "auto:sma-cross-up-4h 3x liq=41"
     }
   ],
   "day": "2026-08-20",
